@@ -1,5 +1,8 @@
-# 🧑‍💻 SUBHAM BAIDYA
-Data Scientist | Python | SQL | R |<br>Jr. Educator at Aptech Learning
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0A2540&height=170&section=header&text=SUBHAM%20BAIDYA&fontSize=52&fontColor=FFFFFF&fontAlignY=35&desc=Data%20Scientist%20%7C%20Python%20%7C%20SQL%20%7C%20R&descAlignY=62&descAlign=50&descSize=18&descColor=89E9FF&animation=fadeIn" />
+
+<p align="center">
+  <img src="https://img.shields.io/badge/👉_Jr._Educator_at_Aptech_Learning-00BFA6?style=for-the-badge&logo=graduation-cap&logoColor=white" />
+</p>
 
 
 ## 🌐 Socials:
