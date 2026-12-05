@@ -1,4 +1,4 @@
-<img src="banner.jpeg" width="100%" />
+<img src="banner.gif" width="100%" />
 
 <h1 align="center">Hey 👋, I'm Subham Baidya</h1>
 <h3 align="center">Data Scientist | Jr. Educator at Aptech Learning.</h3>
