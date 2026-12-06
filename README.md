@@ -2,9 +2,9 @@
 
 
 
-<h1 align="center">🌸 SUBHAM BAIDYA 🌸</h1>
-<h2 align="center">|| Data Scientist ||<br>
-|| Jr. Educator at Aptech Learning ||</h2>
+<h1 align="center">SUBHAM BAIDYA</h1>
+<h2 align="center">| Data Scientist |<br>
+| Jr. Educator at Aptech Learning |</h2>
 
 <div align="center">
 
