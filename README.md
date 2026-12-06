@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img src="Front BG.png" width="100%" alt="Subham Baidya" />
+<img src="Front BG.png" width="50%" alt="Subham Baidya" />
 
 </div>
 
