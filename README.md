@@ -1,3 +1,5 @@
+![Subham Baidya](name.jpg)
+
 <h1 align="center">Hey 👋, I'm Subham Baidya</h1>
 <h3 align="center">| Data Scientist || Jr. Educator at Aptech Learning |</h3>
 
