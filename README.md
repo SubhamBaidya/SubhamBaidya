@@ -1,8 +1,4 @@
-<div align="center">
 
-<img src="[name].jpg" width="100%" alt="Subham Baidya" />
-
-</div>
 
 
 <h1 align="center">Hey 👋, I'm Subham Baidya</h1>
